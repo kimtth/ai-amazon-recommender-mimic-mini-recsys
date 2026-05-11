@@ -1,0 +1,160 @@
+[
+  {
+    "attributes": [
+      "slip resistant",
+      "stable",
+      "cushioned",
+      "low heel"
+    ],
+    "category": "footwear",
+    "description": "A supportive walking shoe for wet floors and long periods of standing.",
+    "popularity": 0.88,
+    "product_type": "slip-resistant shoe",
+    "sku": "shoe-slip-001",
+    "title": "CloudStep Slip-Resistant Walking Shoe"
+  },
+  {
+    "attributes": [
+      "lightweight",
+      "breathable",
+      "springy"
+    ],
+    "category": "footwear",
+    "description": "A fast trainer for running workouts and gym sessions.",
+    "popularity": 0.92,
+    "product_type": "running shoe",
+    "sku": "shoe-run-002",
+    "title": "AeroRun Lightweight Running Shoe"
+  },
+  {
+    "attributes": [
+      "adjustable",
+      "back support",
+      "soft"
+    ],
+    "category": "maternity",
+    "description": "A support band for pregnancy belly and lower back comfort.",
+    "popularity": 0.74,
+    "product_type": "maternity support band",
+    "sku": "maternity-band-003",
+    "title": "Everyday Belly Support Band"
+  },
+  {
+    "attributes": [
+      "warm",
+      "insulated",
+      "wind resistant",
+      "long sleeve"
+    ],
+    "category": "outerwear",
+    "description": "A cold-weather coat for winter commutes and outdoor errands.",
+    "popularity": 0.89,
+    "product_type": "puffer coat",
+    "sku": "coat-puffer-004",
+    "title": "SummitShield Insulated Puffer Coat"
+  },
+  {
+    "attributes": [
+      "warm",
+      "thermal",
+      "moisture wicking"
+    ],
+    "category": "outerwear",
+    "description": "A layering shirt for winter sports and cold-weather clothing systems.",
+    "popularity": 0.79,
+    "product_type": "thermal base layer",
+    "sku": "thermal-base-005",
+    "title": "HeatNest Thermal Base Layer"
+  },
+  {
+    "attributes": [
+      "protective",
+      "shock absorbing",
+      "portable"
+    ],
+    "category": "electronics accessories",
+    "description": "A travel case that protects compact cameras from bumps and scratches.",
+    "popularity": 0.76,
+    "product_type": "camera case",
+    "sku": "camera-case-006",
+    "title": "ShellGuard Compact Camera Case"
+  },
+  {
+    "attributes": [
+      "protective",
+      "scratch resistant",
+      "clear"
+    ],
+    "category": "electronics accessories",
+    "description": "A clear protector for preventing camera screen scratches.",
+    "popularity": 0.71,
+    "product_type": "camera screen protector",
+    "sku": "screen-protector-007",
+    "title": "ClearShield Camera Screen Protector"
+  },
+  {
+    "attributes": [
+      "decorative",
+      "visual focal point",
+      "hangable"
+    ],
+    "category": "home decor",
+    "description": "A coordinated set of prints for refreshing a living room or hallway.",
+    "popularity": 0.8,
+    "product_type": "wall art",
+    "sku": "wall-art-008",
+    "title": "Gallery Grid Wall Art Set"
+  },
+  {
+    "attributes": [
+      "decorative",
+      "soft texture",
+      "color accent"
+    ],
+    "category": "home decor",
+    "description": "A pillow cover that adds texture and color to a sofa or bed.",
+    "popularity": 0.83,
+    "product_type": "decorative pillow cover",
+    "sku": "pillow-cover-009",
+    "title": "Textured Decorative Pillow Cover"
+  },
+  {
+    "attributes": [
+      "portable",
+      "sleep support",
+      "inflatable"
+    ],
+    "category": "camping",
+    "description": "An inflatable mattress for overnight comfort at a campsite.",
+    "popularity": 0.84,
+    "product_type": "camping air mattress",
+    "sku": "air-mattress-010",
+    "title": "TrailRest Compact Air Mattress"
+  },
+  {
+    "attributes": [
+      "warm",
+      "traction",
+      "water resistant"
+    ],
+    "category": "footwear",
+    "description": "Boots for winter camping, hiking, and slippery trails.",
+    "popularity": 0.81,
+    "product_type": "winter boots",
+    "sku": "winter-boots-011",
+    "title": "FrostGrip Winter Hiking Boots"
+  },
+  {
+    "attributes": [
+      "rgb",
+      "high dpi",
+      "programmable buttons"
+    ],
+    "category": "electronics accessories",
+    "description": "A mouse for PC gaming and fast cursor control.",
+    "popularity": 0.86,
+    "product_type": "gaming mouse",
+    "sku": "gaming-mouse-012",
+    "title": "FlashClick RGB Gaming Mouse"
+  }
+]

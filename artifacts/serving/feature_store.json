@@ -1,0 +1,404 @@
+{
+  "navigation_features": {
+    "camping": [
+      "overnight camping comfort",
+      "winter camping"
+    ],
+    "how to decorate a home": [
+      "home decoration",
+      "room refresh"
+    ],
+    "shoes for pregnant women": [
+      "pregnant women",
+      "stable footing"
+    ],
+    "winter clothes": [
+      "cold-weather protection",
+      "providing warmth"
+    ]
+  },
+  "product_features": {
+    "air-mattress-010": [
+      {
+        "behavior_id": "b004",
+        "explanation": "A broad camping query often branches into sleep comfort needs.",
+        "id": "kg-0007",
+        "plausibility_score": 0.7514059926604055,
+        "product_ids": [
+          "air-mattress-010",
+          "winter-boots-011"
+        ],
+        "query": "camping",
+        "relation": "used_for_event",
+        "source_entity": "camping air mattress",
+        "target_entity": "overnight camping comfort",
+        "typicality_score": 0.7335999999999999
+      },
+      {
+        "behavior_id": "b004",
+        "explanation": "Camping navigation can branch by season and terrain.",
+        "id": "kg-0008",
+        "plausibility_score": 0.6547304212506265,
+        "product_ids": [
+          "air-mattress-010",
+          "winter-boots-011"
+        ],
+        "query": "camping",
+        "relation": "used_for_event",
+        "source_entity": "winter boots",
+        "target_entity": "winter camping",
+        "typicality_score": 0.6903999999999999
+      }
+    ],
+    "camera-case-006": [
+      {
+        "behavior_id": "b005",
+        "explanation": "Both accessories protect fragile camera surfaces during storage or travel.",
+        "id": "kg-0009",
+        "plausibility_score": 0.6921782705070356,
+        "product_ids": [
+          "camera-case-006",
+          "screen-protector-007"
+        ],
+        "query": null,
+        "relation": "capableOf",
+        "source_entity": "camera case and camera screen protector",
+        "target_entity": "protecting camera",
+        "typicality_score": 0.748
+      },
+      {
+        "behavior_id": "b005",
+        "explanation": "The products are complementary camera-protection accessories.",
+        "id": "kg-0010",
+        "plausibility_score": 0.5919398553017275,
+        "product_ids": [
+          "camera-case-006",
+          "screen-protector-007"
+        ],
+        "query": null,
+        "relation": "used_with",
+        "source_entity": "camera case",
+        "target_entity": "camera screen protector",
+        "typicality_score": 0.7048
+      }
+    ],
+    "coat-puffer-004": [
+      {
+        "behavior_id": "b002",
+        "explanation": "A puffer coat satisfies the warmth intent behind a broad winter clothing query.",
+        "id": "kg-0003",
+        "plausibility_score": 0.8841599359922733,
+        "product_ids": [
+          "coat-puffer-004"
+        ],
+        "query": "winter clothes",
+        "relation": "capableOf",
+        "source_entity": "puffer coat",
+        "target_entity": "providing warmth",
+        "typicality_score": 0.7767999999999999
+      },
+      {
+        "behavior_id": "b002",
+        "explanation": "The search implies protection against cold conditions.",
+        "id": "kg-0004",
+        "plausibility_score": 0.7079,
+        "product_ids": [
+          "coat-puffer-004"
+        ],
+        "query": "winter clothes",
+        "relation": "used_for_function",
+        "source_entity": "winter clothes",
+        "target_entity": "cold-weather protection",
+        "typicality_score": 0.7335999999999999
+      }
+    ],
+    "gaming-mouse-012": [],
+    "maternity-band-003": [],
+    "pillow-cover-009": [
+      {
+        "behavior_id": "b003",
+        "explanation": "Wall art creates a visual focal point when decorating a home.",
+        "id": "kg-0005",
+        "plausibility_score": 0.8552999999999998,
+        "product_ids": [
+          "wall-art-008",
+          "pillow-cover-009"
+        ],
+        "query": "how to decorate a home",
+        "relation": "used_for_event",
+        "source_entity": "wall art",
+        "target_entity": "home decoration",
+        "typicality_score": 0.7552
+      },
+      {
+        "behavior_id": "b003",
+        "explanation": "Pillow covers add texture and color during home decoration.",
+        "id": "kg-0006",
+        "plausibility_score": 0.8013,
+        "product_ids": [
+          "wall-art-008",
+          "pillow-cover-009"
+        ],
+        "query": "how to decorate a home",
+        "relation": "used_for_event",
+        "source_entity": "decorative pillow cover",
+        "target_entity": "room refresh",
+        "typicality_score": 0.7192
+      }
+    ],
+    "screen-protector-007": [
+      {
+        "behavior_id": "b005",
+        "explanation": "Both accessories protect fragile camera surfaces during storage or travel.",
+        "id": "kg-0009",
+        "plausibility_score": 0.6921782705070356,
+        "product_ids": [
+          "camera-case-006",
+          "screen-protector-007"
+        ],
+        "query": null,
+        "relation": "capableOf",
+        "source_entity": "camera case and camera screen protector",
+        "target_entity": "protecting camera",
+        "typicality_score": 0.748
+      },
+      {
+        "behavior_id": "b005",
+        "explanation": "The products are complementary camera-protection accessories.",
+        "id": "kg-0010",
+        "plausibility_score": 0.5919398553017275,
+        "product_ids": [
+          "camera-case-006",
+          "screen-protector-007"
+        ],
+        "query": null,
+        "relation": "used_with",
+        "source_entity": "camera case",
+        "target_entity": "camera screen protector",
+        "typicality_score": 0.7048
+      }
+    ],
+    "shoe-run-002": [],
+    "shoe-slip-001": [
+      {
+        "behavior_id": "b001",
+        "explanation": "Pregnancy can change balance, so stable footing is a typical shopping intent.",
+        "id": "kg-0001",
+        "plausibility_score": 0.8771413026563283,
+        "product_ids": [
+          "shoe-slip-001"
+        ],
+        "query": "shoes for pregnant women",
+        "relation": "xWant",
+        "source_entity": "pregnant women",
+        "target_entity": "stable footing",
+        "typicality_score": 0.7839999999999999
+      },
+      {
+        "behavior_id": "b001",
+        "explanation": "The shoe addresses traction and stability needs for the audience in the query.",
+        "id": "kg-0002",
+        "plausibility_score": 0.8928356634105601,
+        "product_ids": [
+          "shoe-slip-001"
+        ],
+        "query": "shoes for pregnant women",
+        "relation": "used_for_audience",
+        "source_entity": "slip-resistant shoe",
+        "target_entity": "pregnant women",
+        "typicality_score": 0.7552
+      }
+    ],
+    "thermal-base-005": [],
+    "wall-art-008": [
+      {
+        "behavior_id": "b003",
+        "explanation": "Wall art creates a visual focal point when decorating a home.",
+        "id": "kg-0005",
+        "plausibility_score": 0.8552999999999998,
+        "product_ids": [
+          "wall-art-008",
+          "pillow-cover-009"
+        ],
+        "query": "how to decorate a home",
+        "relation": "used_for_event",
+        "source_entity": "wall art",
+        "target_entity": "home decoration",
+        "typicality_score": 0.7552
+      },
+      {
+        "behavior_id": "b003",
+        "explanation": "Pillow covers add texture and color during home decoration.",
+        "id": "kg-0006",
+        "plausibility_score": 0.8013,
+        "product_ids": [
+          "wall-art-008",
+          "pillow-cover-009"
+        ],
+        "query": "how to decorate a home",
+        "relation": "used_for_event",
+        "source_entity": "decorative pillow cover",
+        "target_entity": "room refresh",
+        "typicality_score": 0.7192
+      }
+    ],
+    "winter-boots-011": [
+      {
+        "behavior_id": "b004",
+        "explanation": "A broad camping query often branches into sleep comfort needs.",
+        "id": "kg-0007",
+        "plausibility_score": 0.7514059926604055,
+        "product_ids": [
+          "air-mattress-010",
+          "winter-boots-011"
+        ],
+        "query": "camping",
+        "relation": "used_for_event",
+        "source_entity": "camping air mattress",
+        "target_entity": "overnight camping comfort",
+        "typicality_score": 0.7335999999999999
+      },
+      {
+        "behavior_id": "b004",
+        "explanation": "Camping navigation can branch by season and terrain.",
+        "id": "kg-0008",
+        "plausibility_score": 0.6547304212506265,
+        "product_ids": [
+          "air-mattress-010",
+          "winter-boots-011"
+        ],
+        "query": "camping",
+        "relation": "used_for_event",
+        "source_entity": "winter boots",
+        "target_entity": "winter camping",
+        "typicality_score": 0.6903999999999999
+      }
+    ]
+  },
+  "query_features": {
+    "camping": [
+      {
+        "behavior_id": "b004",
+        "explanation": "A broad camping query often branches into sleep comfort needs.",
+        "id": "kg-0007",
+        "plausibility_score": 0.7514059926604055,
+        "product_ids": [
+          "air-mattress-010",
+          "winter-boots-011"
+        ],
+        "query": "camping",
+        "relation": "used_for_event",
+        "source_entity": "camping air mattress",
+        "target_entity": "overnight camping comfort",
+        "typicality_score": 0.7335999999999999
+      },
+      {
+        "behavior_id": "b004",
+        "explanation": "Camping navigation can branch by season and terrain.",
+        "id": "kg-0008",
+        "plausibility_score": 0.6547304212506265,
+        "product_ids": [
+          "air-mattress-010",
+          "winter-boots-011"
+        ],
+        "query": "camping",
+        "relation": "used_for_event",
+        "source_entity": "winter boots",
+        "target_entity": "winter camping",
+        "typicality_score": 0.6903999999999999
+      }
+    ],
+    "how to decorate a home": [
+      {
+        "behavior_id": "b003",
+        "explanation": "Wall art creates a visual focal point when decorating a home.",
+        "id": "kg-0005",
+        "plausibility_score": 0.8552999999999998,
+        "product_ids": [
+          "wall-art-008",
+          "pillow-cover-009"
+        ],
+        "query": "how to decorate a home",
+        "relation": "used_for_event",
+        "source_entity": "wall art",
+        "target_entity": "home decoration",
+        "typicality_score": 0.7552
+      },
+      {
+        "behavior_id": "b003",
+        "explanation": "Pillow covers add texture and color during home decoration.",
+        "id": "kg-0006",
+        "plausibility_score": 0.8013,
+        "product_ids": [
+          "wall-art-008",
+          "pillow-cover-009"
+        ],
+        "query": "how to decorate a home",
+        "relation": "used_for_event",
+        "source_entity": "decorative pillow cover",
+        "target_entity": "room refresh",
+        "typicality_score": 0.7192
+      }
+    ],
+    "shoes for pregnant women": [
+      {
+        "behavior_id": "b001",
+        "explanation": "Pregnancy can change balance, so stable footing is a typical shopping intent.",
+        "id": "kg-0001",
+        "plausibility_score": 0.8771413026563283,
+        "product_ids": [
+          "shoe-slip-001"
+        ],
+        "query": "shoes for pregnant women",
+        "relation": "xWant",
+        "source_entity": "pregnant women",
+        "target_entity": "stable footing",
+        "typicality_score": 0.7839999999999999
+      },
+      {
+        "behavior_id": "b001",
+        "explanation": "The shoe addresses traction and stability needs for the audience in the query.",
+        "id": "kg-0002",
+        "plausibility_score": 0.8928356634105601,
+        "product_ids": [
+          "shoe-slip-001"
+        ],
+        "query": "shoes for pregnant women",
+        "relation": "used_for_audience",
+        "source_entity": "slip-resistant shoe",
+        "target_entity": "pregnant women",
+        "typicality_score": 0.7552
+      }
+    ],
+    "winter clothes": [
+      {
+        "behavior_id": "b002",
+        "explanation": "A puffer coat satisfies the warmth intent behind a broad winter clothing query.",
+        "id": "kg-0003",
+        "plausibility_score": 0.8841599359922733,
+        "product_ids": [
+          "coat-puffer-004"
+        ],
+        "query": "winter clothes",
+        "relation": "capableOf",
+        "source_entity": "puffer coat",
+        "target_entity": "providing warmth",
+        "typicality_score": 0.7767999999999999
+      },
+      {
+        "behavior_id": "b002",
+        "explanation": "The search implies protection against cold conditions.",
+        "id": "kg-0004",
+        "plausibility_score": 0.7079,
+        "product_ids": [
+          "coat-puffer-004"
+        ],
+        "query": "winter clothes",
+        "relation": "used_for_function",
+        "source_entity": "winter clothes",
+        "target_entity": "cold-weather protection",
+        "typicality_score": 0.7335999999999999
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+[project]
+name = "ai-aws-recommender-mimic-mini-recsys"
+version = "0.1.0"
+description = "A compact COSMO-style e-commerce commonsense KG and recommender pipeline mimic"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "azure-identity>=1.25.3",
+    "openai>=2.36.0",
+    "python-dotenv>=1.2.2",
+]
+
+[project.scripts]
+mini-recsys = "cosmo_mimic.cli:main"

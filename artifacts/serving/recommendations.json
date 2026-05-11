@@ -1,0 +1,76 @@
+[
+  {
+    "evidence": [
+      {
+        "behavior_id": "b001",
+        "explanation": "Pregnancy can change balance, so stable footing is a typical shopping intent.",
+        "id": "kg-0001",
+        "plausibility_score": 0.8771413026563283,
+        "product_ids": [
+          "shoe-slip-001"
+        ],
+        "query": "shoes for pregnant women",
+        "relation": "xWant",
+        "source_entity": "pregnant women",
+        "target_entity": "stable footing",
+        "typicality_score": 0.7839999999999999
+      },
+      {
+        "behavior_id": "b001",
+        "explanation": "The shoe addresses traction and stability needs for the audience in the query.",
+        "id": "kg-0002",
+        "plausibility_score": 0.8928356634105601,
+        "product_ids": [
+          "shoe-slip-001"
+        ],
+        "query": "shoes for pregnant women",
+        "relation": "used_for_audience",
+        "source_entity": "slip-resistant shoe",
+        "target_entity": "pregnant women",
+        "typicality_score": 0.7552
+      }
+    ],
+    "kg_score": 0.9258,
+    "lexical_score": 0.0661,
+    "popularity_score": 0.88,
+    "score": 0.6782,
+    "sku": "shoe-slip-001",
+    "title": "CloudStep Slip-Resistant Walking Shoe"
+  },
+  {
+    "evidence": [],
+    "kg_score": 0.0,
+    "lexical_score": 0.1508,
+    "popularity_score": 0.86,
+    "score": 0.1712,
+    "sku": "gaming-mouse-012",
+    "title": "FlashClick RGB Gaming Mouse"
+  },
+  {
+    "evidence": [],
+    "kg_score": 0.0,
+    "lexical_score": 0.0606,
+    "popularity_score": 0.92,
+    "score": 0.155,
+    "sku": "shoe-run-002",
+    "title": "AeroRun Lightweight Running Shoe"
+  },
+  {
+    "evidence": [],
+    "kg_score": 0.0,
+    "lexical_score": 0.1098,
+    "popularity_score": 0.74,
+    "score": 0.1417,
+    "sku": "maternity-band-003",
+    "title": "Everyday Belly Support Band"
+  },
+  {
+    "evidence": [],
+    "kg_score": 0.0,
+    "lexical_score": 0.0257,
+    "popularity_score": 0.89,
+    "score": 0.1407,
+    "sku": "coat-puffer-004",
+    "title": "SummitShield Insulated Puffer Coat"
+  }
+]

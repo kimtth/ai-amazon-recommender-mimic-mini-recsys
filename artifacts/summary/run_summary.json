@@ -1,0 +1,97 @@
+{
+  "after_rule_filter": 10,
+  "after_similarity_filter": 10,
+  "cache": {
+    "pending_queries": {},
+    "preloaded_queries": [
+      "camping",
+      "how to decorate a home",
+      "shoes for pregnant women",
+      "winter clothes"
+    ]
+  },
+  "critic_kept_candidates": 10,
+  "demo_cache_hit": true,
+  "demo_query": "shoes for pregnant women",
+  "feature_store_queries": 4,
+  "human_annotation_mimic_samples": 10,
+  "interim_steps": [
+    {
+      "artifact": "ingestion/behavior_raw.jsonl",
+      "description": "Create raw behavior pairs from synthetic catalog behavior.",
+      "records": 6,
+      "step": "ingestion_raw"
+    },
+    {
+      "artifact": "ingestion/behavior_pruned.jsonl",
+      "description": "Prune low-signal behavior pairs.",
+      "records": 5,
+      "step": "ingestion_pruned"
+    },
+    {
+      "artifact": "generation/llm_candidates_raw.jsonl",
+      "description": "Generate commonsense candidates from LLM provider.",
+      "records": 20,
+      "step": "generation_raw"
+    },
+    {
+      "artifact": "curation/llm_candidates_rule_filtered.jsonl",
+      "description": "Apply rule-based filtering to remove generic and circular candidates.",
+      "records": 10,
+      "step": "curation_rule_filter"
+    },
+    {
+      "artifact": "curation/llm_candidates_similarity_filtered.jsonl",
+      "description": "Apply similarity filtering to remove paraphrase-like candidates.",
+      "records": 10,
+      "step": "curation_similarity_filter"
+    },
+    {
+      "artifact": "curation/human_annotations.jsonl",
+      "description": "Create annotation mimic labels.",
+      "records": 10,
+      "step": "annotation"
+    },
+    {
+      "artifact": "curation/critic_scored_candidates.jsonl",
+      "description": "Score and keep candidates via critic classifier.",
+      "records": 10,
+      "step": "critic"
+    },
+    {
+      "artifact": "knowledge/knowledge_graph.json",
+      "description": "Build accepted triples into the knowledge graph.",
+      "records": 10,
+      "step": "knowledge_graph"
+    },
+    {
+      "artifact": "serving/feature_store.json",
+      "description": "Build feature store and cache entries.",
+      "records": 4,
+      "step": "serving_features"
+    },
+    {
+      "artifact": "serving/recommendations.json",
+      "description": "Serve ranked recommendations for the demo query.",
+      "records": 5,
+      "step": "serving_recommendations"
+    }
+  ],
+  "knowledge_graph": {
+    "edges": 10,
+    "nodes": 19,
+    "relations": {
+      "capableOf": 2,
+      "used_for_audience": 1,
+      "used_for_event": 4,
+      "used_for_function": 1,
+      "used_with": 1,
+      "xWant": 1
+    }
+  },
+  "llm_provider": "scripted-llm-trace",
+  "pruned_behavior_pairs": 5,
+  "raw_behavior_pairs": 6,
+  "raw_llm_candidates": 20,
+  "top_recommendation": "shoe-slip-001"
+}
