@@ -6,8 +6,6 @@ This project shows end-to-end flow from behavior data to recommendation using an
 
 For full technical design, workflow, tradeoffs, and COSMO-vs-demo gap, see [ARCHITECTURE.md](ARCHITECTURE.md).
 
-For developer navigation inside the package, see [cosmo_mimic/README.md](cosmo_mimic/README.md).
-
 ## Quick Start
 
 ```powershell
